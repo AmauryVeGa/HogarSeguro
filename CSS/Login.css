@@ -1,0 +1,186 @@
+/* ==========================================================================
+   CSS/Login.css - Estilos para Pantalla de Bienvenida, Login y Registro
+   ========================================================================== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+}
+
+body.auth-body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f4c81 0%, #0d9488 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+}
+
+.auth-container {
+  background: #ffffff;
+  width: 100%;
+  max-width: 460px;
+  border-radius: 16px;
+  padding: 2.25rem;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.22);
+}
+
+.welcome-container {
+  max-width: 760px;
+  text-align: center;
+}
+
+.logo-box {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #0f4c81;
+  margin-bottom: 0.75rem;
+}
+
+.logo-icon {
+  background: #0f4c81;
+  color: #fff;
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+}
+
+h1, h2 {
+  color: #1e293b;
+  margin-bottom: 0.5rem;
+}
+
+p.subtitle {
+  color: #64748b;
+  font-size: 0.94rem;
+  margin-bottom: 1.5rem;
+}
+
+.form-group {
+  text-align: left;
+  margin-bottom: 1.1rem;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  font-size: 0.88rem;
+  color: #334155;
+  margin-bottom: 0.35rem;
+}
+
+.form-control {
+  width: 100%;
+  padding: 0.7rem 0.9rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  transition: 0.2s;
+}
+
+.form-control:focus {
+  outline: none;
+  border-color: #0f4c81;
+  box-shadow: 0 0 0 3px rgba(15, 76, 129, 0.15);
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.75rem 1.35rem;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+.btn-primary {
+  background: #0f4c81;
+  color: #fff;
+  width: 100%;
+}
+
+.btn-primary:hover {
+  background: #093256;
+}
+
+.btn-secondary {
+  background: #0d9488;
+  color: #fff;
+}
+
+.btn-secondary:hover {
+  background: #0f766e;
+}
+
+.btn-outline {
+  background: #f1f5f9;
+  color: #0f4c81;
+  border: 1px solid #cbd5e1;
+}
+
+.alert {
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  font-size: 0.88rem;
+  text-align: left;
+}
+
+.alert-error {
+  background: #fee2e2;
+  color: #b91c1c;
+  border-left: 4px solid #dc2626;
+}
+
+.alert-success {
+  background: #dcfce7;
+  color: #15803d;
+  border-left: 4px solid #16a34a;
+}
+
+.auth-footer {
+  margin-top: 1.25rem;
+  font-size: 0.88rem;
+  color: #64748b;
+  text-align: center;
+}
+
+.auth-footer a {
+  color: #0f4c81;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.features-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0;
+  text-align: left;
+}
+
+.mini-card {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  padding: 1rem;
+  border-radius: 10px;
+}
+
+.mini-card h4 {
+  color: #0f4c81;
+  margin-bottom: 0.3rem;
+}
+
+.mini-card p {
+  font-size: 0.84rem;
+  color: #475569;
+}
